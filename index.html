@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Prime Supplier</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0b0b0b;
+      color: white;
+    }
+
+    header {
+      padding: 20px 40px;
+      border-bottom: 1px solid #222;
+      position: sticky;
+      top: 0;
+      background: #0b0b0b;
+    }
+
+    .nav {
+      max-width: 1200px;
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 26px;
+      font-weight: bold;
+      text-shadow: 0 0 12px white;
+    }
+
+    .nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 20px;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 80px 20px;
+    }
+
+    .hero h1 {
+      font-size: 44px;
+      text-shadow: 0 0 18px white;
+    }
+
+    .hero p {
+      color: #aaa;
+      max-width: 600px;
+      margin: auto;
+    }
+
+    .products {
+      max-width: 1200px;
+      margin: auto;
+      padding: 60px 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 30px;
+    }
+
+    .product {
+      background: #121212;
+      border: 1px solid #222;
+      padding: 25px;
+      text-align: center;
+      transition: 0.3s;
+    }
+
+    .product:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 0 25px rgba(255,255,255,0.06);
+    }
+
+    .product i {
+      font-size: 42px;
+      margin-bottom: 15px;
+    }
+
+    .product h3 {
+      margin: 10px 0;
+    }
+
+    .product p {
+      color: #bbb;
+    }
+
+    .product a {
+      display: block;
+      margin-top: 15px;
+      padding: 12px;
+      background: white;
+      color: black;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      border-top: 1px solid #222;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <div class="logo">PRIME SUPPLIER</div>
+    <nav>
+      <a href="index.html">Home</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <h1>Premium Digital Suppliers</h1>
+  <p>Instant access to trusted product suppliers with real sourcing links.</p>
+  <p>Get 1:1 Product links for $10</p>
+</section>
+
+<section class="products">
+
+  <!-- Cologne -->
+  <div class="product">
+    <i class="fa-solid fa-spray-can"></i>
+    <h3>Cologne Supplier</h3>
+    <p>Designer fragrance sourcing</p>
+    <a href="supplier-cologne.html">$10 - View Supplier</a>
+  </div>
+
+  <!-- AirPods -->
+  <div class="product">
+    <i class="fa-solid fa-headphones"></i>
+    <h3>AirPod Supplier</h3>
+    <p>1:1 & bulk AirPods</p>
+    <a href="supplier-airpods.html">$10 - View Supplier </a>
+  </div>
+
+  <!-- Shoes -->
+  <div class="product">
+    <i class="fa-solid fa-shoe-prints"></i>
+    <h3>Shoes Supplier</h3>
+    <p>Retro & hype sneakers</p>
+    <a href="supplier-shoes.html">$10 - View Supplier</a>
+  </div>
+
+</section>
+
+<footer>
+  © 2026 Prime Supplier
+</footer>
+
+</body>
+</html>
